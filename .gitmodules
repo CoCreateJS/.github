@@ -377,3 +377,9 @@
 	path = modules/coson
 	url = https://github.com/CoCreateJS/coson.git
 	branch = dev
+[submodule "modules/mcp"]
+	path = modules/mcp
+	url = https://github.com/CoCreateJS/mcp.git
+[submodule "modules/load-balancer"]
+	path = modules/load-balancer
+	url = https://github.com/CoCreateJS/load-balancer.git

@@ -198,6 +198,10 @@ module.exports = {
             "path": "./modules/loadtest",
             "repo": "https://github.com/CoCreateJS/loadtest.git"
         },
+        "load-balancer": {
+            "path": "./modules/load-balancer",
+            "repo": "https://github.com/CoCreateJS/load-balancer.git"
+        },
         "local-storage": {
             "path": "./modules/local-storage",
             "repo": "https://github.com/CoCreateJS/local-storage.git"
@@ -205,6 +209,10 @@ module.exports = {
         "log": {
             "path": "./modules/log",
             "repo": "https://github.com/CoCreateJS/log.git"
+        },
+        "mcp": {
+            "path": "./modules/mcp",
+            "repo": "https://github.com/CoCreateJS/mcp.git"
         },
         "notification": {
             "path": "./modules/notification",
