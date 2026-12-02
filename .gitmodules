@@ -383,3 +383,6 @@
 [submodule "modules/load-balancer"]
 	path = modules/load-balancer
 	url = https://github.com/CoCreateJS/load-balancer.git
+[submodule "modules/worker"]
+	path = modules/worker
+	url = https://github.com/CoCreateJS/worker.git
