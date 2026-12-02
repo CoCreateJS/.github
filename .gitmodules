@@ -42,9 +42,9 @@
 	path = modules/autoscaler
 	url = https://github.com/CoCreateJS/autoscaler.git
 
-[submodule "modules/ast"]
-	path = modules/ast
-	url = https://github.com/CoCreateJS/ast.git
+[submodule "modules/evaluate"]
+	path = modules/evaluate
+	url = https://github.com/CoCreateJS/evaluate.git
 
 [submodule "modules/badging"]
 	path = modules/badging
@@ -101,6 +101,10 @@
 [submodule "modules/db"]
 	path = modules/db
 	url = https://github.com/CoCreateJS/db.git
+
+[submodule "modules/disk"]
+	path = modules/disk
+	url = https://github.com/CoCreateJS/disk.git
 
 [submodule "modules/docs"]
 	path = modules/docs
@@ -266,9 +270,9 @@
 	path = modules/web-share
 	url = https://github.com/CoCreateJS/web-share.git
 
-[submodule "modules/workflows"]
-	path = modules/workflows
-	url = https://github.com/CoCreateJS/workflows.git
+[submodule "modules/workflow"]
+	path = modules/workflow
+	url = https://github.com/CoCreateJS/workflow.git
 
 [submodule "plugins/rollup"]
 	path = plugins/rollup
@@ -380,6 +384,10 @@
 [submodule "modules/mcp"]
 	path = modules/mcp
 	url = https://github.com/CoCreateJS/mcp.git
+[submodule "modules/agent"]
+	path = modules/agent
+	url = https://github.com/CoCreateJS/agent.git
+	branch = dev
 [submodule "modules/load-balancer"]
 	path = modules/load-balancer
 	url = https://github.com/CoCreateJS/load-balancer.git

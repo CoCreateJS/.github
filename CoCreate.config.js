@@ -71,9 +71,9 @@ module.exports = {
                 "fs/webpack"
             ]
         },
-        "ast": {
-            "path": "./modules/ast",
-            "repo": "https://github.com/CoCreateJS/ast.git"
+        "evaluate": {
+            "path": "./modules/evaluate",
+            "repo": "https://github.com/CoCreateJS/evaluate.git"
         },
         "badging": {
             "path": "./modules/badging",
@@ -214,6 +214,10 @@ module.exports = {
             "path": "./modules/mcp",
             "repo": "https://github.com/CoCreateJS/mcp.git"
         },
+        "agent": {
+            "path": "./modules/agent",
+            "repo": "https://github.com/CoCreateJS/agent.git"
+        },
         "notification": {
             "path": "./modules/notification",
             "repo": "https://github.com/CoCreateJS/notification.git"
@@ -221,10 +225,6 @@ module.exports = {
         "observer": {
             "path": "./modules/observer",
             "repo": "https://github.com/CoCreateJS/observer.git"
-        },
-        "organizations": {
-            "path": "./modules/organizations",
-            "repo": "https://github.com/CoCreateJS/organizations.git"
         },
         "plugins": {
             "path": "./modules/plugins",
@@ -256,7 +256,7 @@ module.exports = {
         },
         "scrollbar": {
             "path": "./modules/scrollbar",
-            "repo": "https://github.com/cocreatejs/scrollbar.git"
+            "repo": "https://github.com/CoCreateJS/scrollbar.git"
         },
         "search": {
             "path": "./modules/search",
@@ -340,9 +340,9 @@ module.exports = {
             "path": "./modules/web-share",
             "repo": "https://github.com/CoCreateJS/web-share.git"
         },
-        "workflows": {
-            "path": "./modules/workflows",
-            "repo": "https://github.com/CoCreateJS/workflows.git",
+        "workflow": {
+            "path": "./modules/workflow",
+            "repo": "https://github.com/CoCreateJS/workflow.git",
             "exclude": [
                 "fs/webpack"
             ]
