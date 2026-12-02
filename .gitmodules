@@ -74,10 +74,6 @@
 	path = modules/contact-picker
 	url = https://github.com/CoCreateJS/contact-picker.git
 
-[submodule "modules/container"]
-	path = modules/container
-	url = https://github.com/CoCreateJS/container.git
-
 [submodule "modules/crdt"]
 	path = modules/crdt
 	url = https://github.com/CoCreateJS/crdt.git

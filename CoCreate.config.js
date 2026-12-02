@@ -109,10 +109,6 @@ module.exports = {
             "path": "./modules/contact-picker",
             "repo": "https://github.com/CoCreateJS/contact-picker.git"
         },
-        "container": {
-            "path": "./modules/container",
-            "repo": "https://github.com/CoCreateJS/container.git"
-        },
         "coson": {
             "path": "./modules/coson",
             "repo": "https://github.com/CoCreateJS/coson.git"
