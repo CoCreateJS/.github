@@ -98,10 +98,6 @@
 	path = modules/db
 	url = https://github.com/CoCreateJS/db.git
 
-[submodule "modules/disk"]
-	path = modules/disk
-	url = https://github.com/CoCreateJS/disk.git
-
 [submodule "modules/docs"]
 	path = modules/docs
 	url = https://github.com/CoCreateJS/docs.git
