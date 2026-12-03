@@ -46,10 +46,6 @@
 	path = modules/evaluate
 	url = https://github.com/CoCreateJS/evaluate.git
 
-[submodule "modules/badging"]
-	path = modules/badging
-	url = https://github.com/CoCreateJS/badging.git
-
 [submodule "modules/cache"]
 	path = modules/cache
 	url = https://github.com/CoCreateJS/cache.git

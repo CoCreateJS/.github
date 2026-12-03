@@ -75,10 +75,6 @@ module.exports = {
             "path": "./modules/evaluate",
             "repo": "https://github.com/CoCreateJS/evaluate.git"
         },
-        "badging": {
-            "path": "./modules/badging",
-            "repo": "https://github.com/CoCreateJS/badging.git"
-        },
         "cache": {
             "path": "./modules/cache",
             "repo": "https://github.com/CoCreateJS/cache.git"
