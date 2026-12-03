@@ -288,7 +288,7 @@ Or use JavaScript to execute application operations:
 
 ```javascript
 crud.send({
-  method: 'object.create',
+  execute: 'object.create',
   array: 'users',
   object: {
     name: 'Jane Doe',
