@@ -158,10 +158,6 @@
 	path = modules/observer
 	url = https://github.com/CoCreateJS/observer.git
 
-[submodule "modules/organizations"]
-	path = modules/organizations
-	url = https://github.com/CoCreateJS/organizations.git
-
 [submodule "modules/plugins"]
 	path = modules/plugins
 	url = https://github.com/CoCreateJS/plugins.git
@@ -376,9 +372,6 @@
 	path = modules/agent
 	url = https://github.com/CoCreateJS/agent.git
 	branch = dev
-[submodule "modules/load-balancer"]
-	path = modules/load-balancer
-	url = https://github.com/CoCreateJS/load-balancer.git
 [submodule "modules/worker"]
 	path = modules/worker
 	url = https://github.com/CoCreateJS/worker.git

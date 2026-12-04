@@ -36,7 +36,7 @@ module.exports = {
     "modules": {
         "actions": {
             "path": "./modules/actions",
-            "repo": "https://github.com/CoCreateJS/Actions.git"
+            "repo": "https://github.com/CoCreateJS/actions.git"
         },
         "api": {
             "path": "./modules/api",
@@ -189,14 +189,6 @@ module.exports = {
         "loadtest": {
             "path": "./modules/loadtest",
             "repo": "https://github.com/CoCreateJS/loadtest.git"
-        },
-        "load-balancer": {
-            "path": "./modules/load-balancer",
-            "repo": "https://github.com/CoCreateJS/load-balancer.git"
-        },
-        "local-storage": {
-            "path": "./modules/local-storage",
-            "repo": "https://github.com/CoCreateJS/local-storage.git"
         },
         "log": {
             "path": "./modules/log",
