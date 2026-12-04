@@ -287,8 +287,8 @@ Developers can define common application behavior directly through HTML attribut
 Or use JavaScript to execute application operations:
 
 ```javascript
-crud.send({
-  execute: 'object.create',
+CoCreate.db.execute({
+  execute: 'db.object.create',
   array: 'users',
   object: {
     name: 'Jane Doe',

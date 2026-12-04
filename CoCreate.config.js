@@ -120,13 +120,6 @@ module.exports = {
                 "fs/webpack"
             ]
         },
-        "crud": {
-            "path": "./modules/crud",
-            "repo": "https://github.com/CoCreateJS/crud.git",
-            "exclude": [
-                "fs/webpack"
-            ]
-        },
         "css-parser": {
             "path": "./modules/css-parser",
             "repo": "https://github.com/CoCreateJS/css-parser.git"
