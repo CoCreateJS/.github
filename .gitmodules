@@ -375,3 +375,7 @@
 [submodule "modules/worker"]
 	path = modules/worker
 	url = https://github.com/CoCreateJS/worker.git
+
+[submodule "modules/dns"]
+	path = modules/dns
+	url = https://github.com/CoCreateJS/dns.git
