@@ -291,6 +291,10 @@ module.exports = {
             "path": "./modules/tcp",
             "repo": "https://github.com/CoCreateJS/tcp.git"
         },
+        "udp": {
+            "path": "./modules/udp",
+            "repo": "https://github.com/CoCreateJS/udp.git"
+        },
         "usage": {
             "path": "./modules/usage",
             "repo": "https://github.com/CoCreateJS/usage.git",

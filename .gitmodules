@@ -385,3 +385,7 @@
 [submodule "modules/tcp"]
 	path = modules/tcp
 	url = https://github.com/CoCreateJS/tcp.git
+
+[submodule "modules/udp"]
+	path = modules/udp
+	url = https://github.com/CoCreateJS/udp.git
