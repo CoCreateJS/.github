@@ -295,6 +295,10 @@ module.exports = {
             "path": "./modules/udp",
             "repo": "https://github.com/CoCreateJS/udp.git"
         },
+        "quic": {
+            "path": "./modules/quic",
+            "repo": "https://github.com/CoCreateJS/quic.git"
+        },
         "usage": {
             "path": "./modules/usage",
             "repo": "https://github.com/CoCreateJS/usage.git",

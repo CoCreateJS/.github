@@ -389,3 +389,7 @@
 [submodule "modules/udp"]
 	path = modules/udp
 	url = https://github.com/CoCreateJS/udp.git
+
+[submodule "modules/quic"]
+	path = modules/quic
+	url = https://github.com/CoCreateJS/quic.git
