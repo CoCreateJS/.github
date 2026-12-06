@@ -97,6 +97,10 @@ module.exports = {
                 "fs/webpack"
             ]
         },
+        "http": {
+            "path": "./modules/http",
+            "repo": "https://github.com/CoCreateJS/http.git"
+        },
         "config": {
             "path": "./modules/config",
             "repo": "https://github.com/CoCreateJS/config.git"
