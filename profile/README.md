@@ -267,7 +267,6 @@ if (server.isPrimary) {
 
 if (server.isWorker) {
   await import('@cocreate/users');
-  await import('@cocreate/organizations');
 }
 ```
 
@@ -1097,7 +1096,6 @@ Modules can be imported when needed:
 
 ```javascript
 await import('@cocreate/users');
-await import('@cocreate/organizations');
 await import('@cocreate/notification');
 ```
 
