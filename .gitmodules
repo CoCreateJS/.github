@@ -379,3 +379,6 @@
 [submodule "modules/dns"]
 	path = modules/dns
 	url = https://github.com/CoCreateJS/dns.git
+[submodule "modules/tcp"]
+	path = modules/tcp
+	url = https://github.com/CoCreateJS/tcp.git

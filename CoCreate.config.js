@@ -283,6 +283,10 @@ module.exports = {
                 "fs/webpack"
             ]
         },
+        "tcp": {
+            "path": "./modules/tcp",
+            "repo": "https://github.com/CoCreateJS/tcp.git"
+        },
         "usage": {
             "path": "./modules/usage",
             "repo": "https://github.com/CoCreateJS/usage.git",
