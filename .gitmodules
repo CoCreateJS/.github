@@ -393,3 +393,7 @@
 [submodule "modules/quic"]
 	path = modules/quic
 	url = https://github.com/CoCreateJS/quic.git
+
+[submodule "modules/fetch"]
+	path = modules/fetch
+	url = https://github.com/CoCreateJS/fetch.git
