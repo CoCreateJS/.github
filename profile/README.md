@@ -243,14 +243,13 @@ if (server.isPrimary) {
 }
 
 if (server.isWorker) {
-  server.routes.set('/health', async (req, res) => {
-    res.writeHead(200, {
-      'Content-Type': 'application/json'
-    });
-
-    res.end(JSON.stringify({
-      status: 'healthy'
-    }));
+  await server.db.execute({
+    execute: 'db.object.create',
+    array: 'files',
+    object: [{
+      host: ['*'], pathname: '/health', src: '{"status":"healthy"}',
+      'content-type': 'application/json'
+    }]
   });
 }
 ```
@@ -1104,17 +1103,16 @@ await import('@cocreate/notification');
 
 ### Extensible Runtime
 
-CoCreateServer allows developers to add custom routes, operations, services, and integrations.
+CoCreateServer allows developers to define database-backed file endpoints, operations, services, and integrations.
 
 ```javascript
-server.routes.set('/api/custom', async (req, res) => {
-  res.writeHead(200, {
-    'Content-Type': 'application/json'
-  });
-
-  res.end(JSON.stringify({
-    message: 'Hello from CoCreateServer'
-  }));
+await server.db.execute({
+  execute: 'db.object.create',
+  array: 'files',
+  object: [{
+    host: ['*'], pathname: '/api/custom', src: '{"message":"Hello from CoCreateServer"}',
+    'content-type': 'application/json'
+  }]
 });
 ```
 
