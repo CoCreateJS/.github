@@ -81,10 +81,6 @@
 	path = modules/cron
 	url = https://github.com/CoCreateJS/cron.git
 
-[submodule "modules/crud"]
-	path = modules/crud
-	url = https://github.com/CoCreateJS/crud.git
-
 [submodule "modules/css-parser"]
 	path = modules/css-parser
 	url = https://github.com/CoCreateJS/css-parser.git

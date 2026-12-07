@@ -155,6 +155,10 @@ module.exports = {
             "path": "./modules/elements",
             "repo": "https://github.com/CoCreateJS/elements.git"
         },
+        "fetch": {
+            "path": "./modules/fetch",
+            "repo": "https://github.com/CoCreateJS/fetch.git"
+        },
         "events": {
             "path": "./modules/events",
             "repo": "https://github.com/CoCreateJS/events.git"
