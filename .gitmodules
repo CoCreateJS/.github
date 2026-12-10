@@ -205,6 +205,10 @@
 	path = modules/socket
 	url = https://github.com/CoCreateJS/socket.git
 
+[submodule "modules/smtp"]
+	path = modules/smtp
+	url = https://github.com/CoCreateJS/smtp.git
+
 [submodule "modules/speech-recognition"]
 	path = modules/speech-recognition
 	url = https://github.com/CoCreateJS/speech-recognition.git
