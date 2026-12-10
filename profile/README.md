@@ -82,6 +82,7 @@ From understanding an objective to planning, executing, verifying, and completin
 - [Architecture](#architecture)
 - [Use Cases](#use-cases)
 - [Design Philosophy](#design-philosophy)
+- [Application Development Philosophy](#application-development-philosophy)
 - [Project Repositories](#project-repositories)
 - [Development Roadmap](#development-roadmap)
 - [Contributing](#contributing)
@@ -1342,6 +1343,13 @@ Additional modules and integrations are available through the organization and t
 Follow the [CoCreateJS Master Roadmap](https://github.com/CoCreateJS/.github/blob/main/ROADMAP.md) for ecosystem-wide development objectives, production readiness, architectural improvements, and ongoing standards and security monitoring.
 
 ---
+
+## Application Development Philosophy
+
+CoCreateJS separates reusable runtime primitives from application-specific business behavior. Data structures, interfaces, permissions, workflows, events, configuration, and integrations define the application. The runtime executes common operations; configurable workflows compose those operations for a particular business. This lets teams develop new application concepts without necessarily creating a corresponding server module, controller, service, or custom API endpoint, while leaving custom code available whenever required.
+
+Capabilities and maturity differ by module. In particular, CoCreateDB's current `Next` development branch is not yet a production release: its module README identifies complete external durability, distributed acquisition, and production integration as unfinished. For DNS, Autoscaler, cloud services, and Agent integrations, verify the module documentation and deployment configuration before assuming a provider-specific capability is available.
+
 
 ## Contributing
 

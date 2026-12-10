@@ -97,6 +97,10 @@ module.exports = {
                 "fs/webpack"
             ]
         },
+        "http": {
+            "path": "./modules/http",
+            "repo": "https://github.com/CoCreateJS/http.git"
+        },
         "config": {
             "path": "./modules/config",
             "repo": "https://github.com/CoCreateJS/config.git"
@@ -151,6 +155,10 @@ module.exports = {
             "path": "./modules/elements",
             "repo": "https://github.com/CoCreateJS/elements.git"
         },
+        "fetch": {
+            "path": "./modules/fetch",
+            "repo": "https://github.com/CoCreateJS/fetch.git"
+        },
         "events": {
             "path": "./modules/events",
             "repo": "https://github.com/CoCreateJS/events.git"
@@ -198,6 +206,10 @@ module.exports = {
         "notification": {
             "path": "./modules/notification",
             "repo": "https://github.com/CoCreateJS/notification.git"
+        },
+        "smtp": {
+            "path": "./modules/smtp",
+            "repo": "https://github.com/CoCreateJS/smtp.git"
         },
         "observer": {
             "path": "./modules/observer",
@@ -282,6 +294,18 @@ module.exports = {
             "exclude": [
                 "fs/webpack"
             ]
+        },
+        "tcp": {
+            "path": "./modules/tcp",
+            "repo": "https://github.com/CoCreateJS/tcp.git"
+        },
+        "udp": {
+            "path": "./modules/udp",
+            "repo": "https://github.com/CoCreateJS/udp.git"
+        },
+        "quic": {
+            "path": "./modules/quic",
+            "repo": "https://github.com/CoCreateJS/quic.git"
         },
         "usage": {
             "path": "./modules/usage",

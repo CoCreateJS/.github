@@ -61,6 +61,9 @@
 [submodule "modules/cluster"]
 	path = modules/cluster
 	url = https://github.com/CoCreateJS/cluster.git
+[submodule "modules/http"]
+	path = modules/http
+	url = https://github.com/CoCreateJS/http.git
 
 [submodule "modules/config"]
 	path = modules/config
@@ -77,10 +80,6 @@
 [submodule "modules/cron"]
 	path = modules/cron
 	url = https://github.com/CoCreateJS/cron.git
-
-[submodule "modules/crud"]
-	path = modules/crud
-	url = https://github.com/CoCreateJS/crud.git
 
 [submodule "modules/css-parser"]
 	path = modules/css-parser
@@ -205,6 +204,10 @@
 [submodule "modules/socket"]
 	path = modules/socket
 	url = https://github.com/CoCreateJS/socket.git
+
+[submodule "modules/smtp"]
+	path = modules/smtp
+	url = https://github.com/CoCreateJS/smtp.git
 
 [submodule "modules/speech-recognition"]
 	path = modules/speech-recognition
@@ -375,3 +378,22 @@
 [submodule "modules/worker"]
 	path = modules/worker
 	url = https://github.com/CoCreateJS/worker.git
+
+[submodule "modules/dns"]
+	path = modules/dns
+	url = https://github.com/CoCreateJS/dns.git
+[submodule "modules/tcp"]
+	path = modules/tcp
+	url = https://github.com/CoCreateJS/tcp.git
+
+[submodule "modules/udp"]
+	path = modules/udp
+	url = https://github.com/CoCreateJS/udp.git
+
+[submodule "modules/quic"]
+	path = modules/quic
+	url = https://github.com/CoCreateJS/quic.git
+
+[submodule "modules/fetch"]
+	path = modules/fetch
+	url = https://github.com/CoCreateJS/fetch.git
