@@ -207,6 +207,10 @@ module.exports = {
             "path": "./modules/notification",
             "repo": "https://github.com/CoCreateJS/notification.git"
         },
+        "smtp": {
+            "path": "./modules/smtp",
+            "repo": "https://github.com/CoCreateJS/smtp.git"
+        },
         "observer": {
             "path": "./modules/observer",
             "repo": "https://github.com/CoCreateJS/observer.git"
