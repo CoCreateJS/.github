@@ -1,8 +1,8 @@
 # CoCreateJS Master Roadmap
-Revision 1 — 2026-12-09
+Revision 2 — 2026-12-12
 
 ## Charter
-Single authoritative, unranked inventory of development, validation and maintenance objectives. Reduce outstanding architectural work until the platform is production-stable. Stable internal implementations require no routine changes; externally governed interfaces enter monitoring, with work reopened only when evidence warrants it. Statuses are provisional until verified against source and tests. Preserve completed decisions and stable task IDs.
+Authoritative, unranked inventory of architectural development and initial validation objectives. Immediate execution is tracked in [TODO.md](TODO.md); standing monitoring and upkeep are tracked in [MAINTENANCE.md](MAINTENANCE.md). Reduce outstanding architectural work until the platform is production-stable. Stable internal implementations require no routine changes; externally governed interfaces enter monitoring, with work reopened only when evidence warrants it. Statuses are provisional until verified against source and tests. Preserve completed decisions and stable task IDs.
 
 ## A — Networking and transport
 - A.1 Development — Native Socket transport; remove legacy dependencies.
@@ -15,7 +15,7 @@ Single authoritative, unranked inventory of development, validation and maintena
 ## B — Database
 - B.1 Development — Distributed awareness; memory/local disk miss → peer retrieval → persistence. Decide awareness storage.
 - B.2 Development — Verify persistence enablement and read/write paths; optional prefix, known path and organization ordering unresolved.
-- B.3 Continuous improvement — CRUD, query planner, filtering, sorting, indexing, memory and consumer-facing latency. Acknowledge only after required logical operations and applicable durability guarantees.
+- B.3 Continuous improvement — Transferred to MAINTENANCE.md M.3; ID retained for historical references.
 - B.4 Development — Optional top-level Evaluate inline per matched document during CRUD traversal before final eligibility; no extra result-set pass; authorized transformations/workflows.
 - B.5 Development — Atomic filtered CRUD mutation returning updated object; authoritative consistency across workers/servers, ownership, expiry, recovery and failover. No dedicated lock API. Enables TLS coordination, WebAuthn credential operations and safe Web Push cleanup.
 - B.6 Development — Geospatial bounding box, radius, polygon and proximity ordering; verify implementation coverage.
@@ -54,7 +54,7 @@ Retain independently addressable tree/branch/leaf filesystem and object-storage 
 - F.6 Validation — Authoritative DNS, interoperability and lifecycle.
 - F.7 Pending — MCP versioned specification, JSON-RPC, HTTP and authorization compliance review.
 
-Each external protocol transitions to Monitoring after independent interoperability, security, regression and performance acceptance. Observe standards revisions, errata, security advisories, browser/CA/runtime changes; no routine rewrites without a trigger.
+These are initial acceptance objectives only. Ongoing external specification monitoring is governed by MAINTENANCE.md M.1–M.2.
 
 ## G — Runtime, build and distribution
 - G.1 Validation — Zero third-party production JS dependencies; verify final bundle and runtime externals.
@@ -65,13 +65,9 @@ Each external protocol transitions to Monitoring after independent interoperabil
 - G.6 Pending — Startup, memory and end-to-end production latency benchmarks.
 - G.7 Pending — Minimal Linux runtime dependencies, clean-host startup, architecture and integrity checks.
 
-## Immediate execution sequence (not a permanent ranking)
-1. Complete Task 4C (G.2–G.4), locally validate three distributions and release promotion.
-2. Native QUIC and HTTP/3 independent-client validation across TCP/TLS/KMS/Socket/Cluster (A.3/A.4/F.4).
-3. Final server build baseline and optimization (G.1/G.5–G.7).
-4. Reconcile remaining development tasks individually, including B.5 and D.1; dependency order governs execution.
+## H — Client and application
+- H.1 Validation — Declarative reactive client, Canvas, Render, Elements, Events and Notification integration; verify recent changes.
+- H.2 Development — Self-extensible application workflows and agents, including reactive maintenance infrastructure (TODO T.1–T.6).
 
-## Validation and maintenance policy
-For each task record evidence, dependencies, acceptance criteria, unresolved decisions and last verified source/version. Move to Stable only after relevant tests and production readiness evidence. Move externally governed stable items to Monitoring. Reopen on security advisory, standards/runtime change, regression, operational incident or measured performance need. Avoid changes solely to keep a maintenance item active. Preserve history and stable IDs. Review one item at a time; no repeated audits without new evidence.
-
-Reconcile reported local changes with committed source and verify CI execution before declaring stability. Track detailed regression evidence and sensitive security findings privately; this public roadmap records objectives and readiness, not exploitable weaknesses.
+## Acceptance policy
+Preserve stable task IDs and decisions. Record dependencies, evidence, acceptance criteria, unresolved decisions and last verified source/version. Reconcile local reports with committed source and CI before declaring stability. Move accepted external interfaces to maintenance monitoring. Keep detailed sensitive security findings private.
