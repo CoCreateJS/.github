@@ -251,6 +251,10 @@ module.exports = {
             "path": "./modules/search",
             "repo": "https://github.com/CoCreateJS/search.git"
         },
+        "send": {
+            "path": "./modules/send",
+            "repo": "https://github.com/CoCreateJS/send.git"
+        },
         "service-worker": {
             "path": "./modules/service-worker",
             "repo": "https://github.com/CoCreateJS/service-worker.git"
@@ -520,10 +524,6 @@ module.exports = {
             "exclude": [
                 "fs/webpack"
             ]
-        },
-        "server-ai": {
-            "path": "./plugins/server-ai",
-            "repo": "https://github.com/frankpagan/CoCreate-server-ai.git"
         },
         "webpack": {
             "path": "./plugins/webpack",

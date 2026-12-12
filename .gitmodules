@@ -397,3 +397,6 @@
 [submodule "modules/fetch"]
 	path = modules/fetch
 	url = https://github.com/CoCreateJS/fetch.git
+[submodule "modules/send"]
+	path = modules/send
+	url = https://github.com/CoCreateJS/send.git
