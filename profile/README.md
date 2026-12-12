@@ -8,9 +8,11 @@ From declarative interfaces to distributed infrastructure, CoCreateJS unifies ap
 
 Build applications with JavaScript. Connect AI through MCP. Give authorized agents the tools to understand, build, and operate your applications.
 
-CoCreateJS brings together three complementary pillars—**CoCreateClient, CoCreateServer, and CoCreateAI**—supported by a growing ecosystem of reusable modules, database engines, integrations, and infrastructure services.
+CoCreateJS brings together three complementary pillars—**CoCreateClient, CoCreateServer, and CoCreateAgent**—supported by a growing ecosystem of reusable modules, database engines, integrations, and infrastructure services.
 
 Together, they provide a connected foundation for creating applications, running them across environments, and turning business objectives into executable workflows.
+
+CoCreateJS is application-agnostic: applications are defined through interfaces, data, permissions, workflows, events, configuration, and integrations. The shared runtime provides reusable capabilities so developers can introduce new business concepts without necessarily building a corresponding server module, controller, service, or custom API endpoint. Configurable workflows compose business behavior from those capabilities; custom JavaScript, routes, modules, and integrations remain available for unrestricted extension.
 
 **One ecosystem. Three pillars. Unlimited possibilities.**
 
@@ -46,19 +48,19 @@ Deploy independently, extend existing applications, or coordinate distributed wo
 
 **Package:** `@cocreate/server`
 
-### CoCreateAI
-
-**One intelligence. Any role. Every task.**
-
-Connect intelligent agents to your applications, business data, APIs, workflows, and distributed infrastructure.
-
-CoCreateAI enables AI-powered experiences that go beyond conversation and code generation. Through authorized tools and runtime capabilities, agents can assist with customer relationships, communications, marketing, finance, software development, analytics, deployments, and infrastructure operations.
-
-From understanding an objective to planning, executing, verifying, and completing work, CoCreateAI brings intelligence into the entire application and business lifecycle.
+### [CoCreateAgent](https://github.com/CoCreateJS/agent)
 
 **Understand and orchestrate.**
 
-**Package:** `@cocreate/ai`
+Connect intelligent agents to your applications, business data, APIs, workflows, and distributed infrastructure.
+
+CoCreateAgent is a model-agnostic agent runtime that connects intelligence to application data, tools, workflows, interfaces, and infrastructure. It enables intelligent experiences that go beyond conversation and code generation. Through authorized tools and runtime capabilities, agents can assist with customer relationships, communications, marketing, finance, software development, analytics, deployments, and infrastructure operations.
+
+From understanding an objective to planning, executing, verifying, and completing work, CoCreateAgent brings intelligence into the entire application and business lifecycle.
+
+**Understand and orchestrate.**
+
+**Package:** `@cocreate/agent`
 
 ---
 
@@ -69,7 +71,7 @@ From understanding an objective to planning, executing, verifying, and completin
 - [Quick Start](#quick-start)
 - [CoCreateClient — Build and Interact](#cocreateclient--build-and-interact)
 - [CoCreateServer — Execute and Operate](#cocreateserver--execute-and-operate)
-- [CoCreateAI — Understand and Orchestrate](#cocreateai--understand-and-orchestrate)
+- [CoCreateAgent — Understand and Orchestrate](#cocreateagent--understand-and-orchestrate)
 - [AI-Native Applications and Business Automation](#ai-native-applications-and-business-automation)
 - [CoCreateMCP — Connecting Intelligence to Capabilities](#cocreatemcp--connecting-intelligence-to-capabilities)
 - [Data and Storage — Freedom by Design](#data-and-storage--freedom-by-design)
@@ -84,7 +86,6 @@ From understanding an objective to planning, executing, verifying, and completin
 - [Design Philosophy](#design-philosophy)
 - [Application Development Philosophy](#application-development-philosophy)
 - [Project Repositories](#project-repositories)
-- [Development Roadmap](#development-roadmap)
 - [Contributing](#contributing)
 - [License](#license)
 - [Resources](#resources)
@@ -105,6 +106,8 @@ The result is a fragmented application environment.
 
 **CoCreateJS takes a different approach.**
 
+The goal is to let teams create different applications on the same reusable server-side foundation. Application-specific concepts can live in data, configuration, permissions, and workflows instead of requiring a new layer of backend code for every feature. This reduces repeated server-side development; it does not limit teams from adding custom code when the runtime primitives are not the right fit.
+
 Instead of treating every capability as a separate technology stack, CoCreateJS provides a unified JavaScript ecosystem where applications, data, services, workflows, AI agents, and infrastructure can interact through shared interfaces.
 
 ### Build Without Unnecessary Complexity
@@ -121,7 +124,7 @@ Connect intelligent agents to the applications, APIs, business data, and infrast
 
 ### Adopt What You Need
 
-Use CoCreateClient, CoCreateServer, or CoCreateAI independently.
+Use CoCreateClient, CoCreateServer, or CoCreateAgent independently. Define application behavior through interfaces, data, permissions, workflows, events, configuration, and integrations, and extend the runtime with custom code when needed.
 
 Integrate individual modules into existing applications without adopting the entire ecosystem.
 
@@ -143,7 +146,7 @@ CoCreateJS is organized around three complementary capabilities.
 |---|---|---|
 | **CoCreateClient** | Build and interact | Interfaces, application behavior, connectivity, offline experiences |
 | **CoCreateServer** | Execute and operate | APIs, data, workflows, networking, distributed infrastructure |
-| **CoCreateAI** | Understand and orchestrate | Intelligent agents, business automation, development, operations |
+| **CoCreateAgent** | Understand and orchestrate | Intelligent agents, business automation, development, operations |
 
 These pillars are supported by reusable technologies that extend their capabilities.
 
@@ -153,20 +156,40 @@ These pillars are supported by reusable technologies that extend their capabilit
 |---|---|
 | **CoCreateDB** | Native document storage, indexing, querying, and synchronization |
 | **CoCreateMCP** | Model Context Protocol interface for authorized runtime capabilities |
-| **CoCreateAST** | Structured application logic and executable workflows |
+| **CoCreate Evaluate** | Structured expressions and JavaScript-like AST workflow execution across supported environments |
 | **CoCreateKMS** | Cryptographic keys, credentials, and secret management |
 | **CoCreateCluster** | Worker coordination and distributed execution |
 | **CoCreateCLI** | Development, installation, and operational commands |
 | **CoCreateDevice** | Cross-platform application and device integration |
+| **CoCreateAgent** | Model-agnostic agent execution and authorized tool orchestration |
+| **CoCreateDNS** | Authoritative DNS and DNS-based application traffic placement |
+| **CoCreateWorkflow** | Configurable organization-scoped business workflow execution |
 | **CoCreate Modules** | Reusable application and infrastructure functionality |
 
 These technologies are independently valuable, but they do not need to become separate entry points into the main CoCreateJS story.
 
 For example, CoCreateServer supports numerous database adapters. Developers can use MongoDB, PostgreSQL, MySQL, SQLite, and other compatible storage systems without adopting CoCreateDB.
 
-Similarly, CoCreateAI can connect to existing business applications and external APIs without requiring those systems to be rebuilt.
+Similarly, CoCreateAgent can connect to existing business applications and external APIs without requiring those systems to be rebuilt.
 
 **The pillars define how developers and users engage with CoCreateJS. The supporting technologies provide the capabilities behind them.**
+
+### Runtime Capability Map
+
+The modules below are composed as needed; their exact behavior depends on the host runtime, configuration, provider credentials, and deployment. Module repositories document APIs and limitations.
+
+| Capability | Role in the ecosystem |
+|---|---|
+| **DB** | Local-first document storage, automatic indexing, rich queries, configurable roots, and filesystem/OPFS persistence. Distributed acquisition and production guarantees are under development; see the status note in [CoCreateDB](#cocreatedb--native-data-and-indexing). |
+| **DNS** | Distributed authoritative DNS over UDP/TCP, with configurable selection among eligible A/AAAA destinations for DNS-based application placement. |
+| **Cluster / Socket** | Primary and worker coordination, IPC, discovery, mesh messaging, and bidirectional client/server or server/server communication. |
+| **Events / Worker / Service Worker** | Isomorphic event registration and async dispatch; JavaScript execution in client/server workers; scoped browser background registration and messaging, with caching and notification integrations where configured. |
+| **Authenticate / Authorize** | Session-based identity verification and configurable operation-level access control. |
+| **KMS** | Cryptographic key management, encryption, signing, verification, and key rotation. |
+| **Workflow / Evaluate** | Structured workflow execution and dynamic expressions for application-specific business behavior. |
+| **Agent / API / MCP** | Model-agnostic agent execution, configurable external API integrations, and authorized MCP access for compatible clients. |
+| **Notification / Autoscaler / CLI** | Persistent notification records and configurable delivery (push is implemented; email/SMS handlers are reserved); configured resource/geographic scaling integrations; development and operational tooling. |
+
 
 ---
 
@@ -220,14 +243,13 @@ if (server.isPrimary) {
 }
 
 if (server.isWorker) {
-  server.routes.set('/health', async (req, res) => {
-    res.writeHead(200, {
-      'Content-Type': 'application/json'
-    });
-
-    res.end(JSON.stringify({
-      status: 'healthy'
-    }));
+  await server.db.execute({
+    execute: 'db.object.create',
+    array: 'files',
+    object: [{
+      host: ['*'], pathname: '/health', src: '{"status":"healthy"}',
+      'content-type': 'application/json'
+    }]
   });
 }
 ```
@@ -245,7 +267,6 @@ if (server.isPrimary) {
 
 if (server.isWorker) {
   await import('@cocreate/users');
-  await import('@cocreate/organizations');
 }
 ```
 
@@ -253,11 +274,11 @@ The runtime can be extended without requiring every module to be loaded in every
 
 ### Connect AI
 
-CoCreateAI provides application-integrated AI experiences, while CoCreateMCP exposes authorized server capabilities to compatible AI clients.
+CoCreateAgent provides application-integrated AI experiences, while CoCreateMCP exposes authorized server capabilities to compatible AI clients.
 
 AI clients can use configured tools to interact with application data, execute workflows, and perform supported operations through CoCreateServer.
 
-See the CoCreateAI and CoCreateMCP sections for the architecture.
+See the CoCreateAgent and CoCreateMCP sections for the architecture.
 
 ---
 
@@ -289,7 +310,7 @@ Developers can define common application behavior directly through HTML attribut
 Or use JavaScript to execute application operations:
 
 ```javascript
-CoCreate.db.execute({
+await CoCreate.db.execute({
   execute: 'db.object.create',
   array: 'users',
   object: {
@@ -431,19 +452,17 @@ An authorized agent may inspect application state, query data, execute workflows
 
 ---
 
-## CoCreateAI — Understand and Orchestrate
+## CoCreateAgent — Understand and Orchestrate
 
-### One intelligence. Any role. Every task.
+### Understand and orchestrate.
 
-CoCreateAI connects intelligent agents to the applications, business processes, data, APIs, workflows, and infrastructure available through CoCreateJS.
+CoCreateAgent is a model-agnostic agent runtime that connects intelligence to application data, tools, workflows, interfaces, and infrastructure. It can discover and use configured capabilities, retain configured context, and orchestrate authorized operations. It is designed to move beyond isolated AI conversations and task-specific assistants; available behavior depends on configured inference providers, tools, runtime modules, and permissions.
 
-It is designed to move beyond isolated AI conversations and task-specific assistants.
-
-**CoCreateAI brings intelligence into the operating environment of the application itself.**
+**CoCreateAgent connects model-driven intelligence to the operating environment of the application itself.**
 
 ### Intelligence Across the Entire Business
 
-CoCreateAI is not limited to software development or infrastructure management.
+CoCreateAgent can support more than software development or infrastructure management when the application exposes suitable tools and permissions.
 
 Through connected application capabilities, it can support roles and workflows across an organization.
 
@@ -479,7 +498,7 @@ Inspect telemetry, evaluate capacity, manage configured deployments, and assist 
 
 An AI assistant traditionally provides information, recommendations, or generated code.
 
-CoCreateAI can connect those decisions to executable application capabilities.
+CoCreateAgent connects model reasoning to executable application capabilities through configured tools and workflows.
 
 Consider a request:
 
@@ -497,7 +516,7 @@ A connected workflow could:
 8. Update conversation and customer records.
 9. Record the execution results.
 
-The AI can use the application's existing data and tools rather than relying on disconnected external systems.
+The Agent can use the application's existing data and tools rather than relying on disconnected external systems, subject to configured permissions and integrations.
 
 ### Business Automation
 
@@ -520,7 +539,7 @@ CoCreateServer can coordinate scheduled execution through supported jobs and wor
 
 The database can preserve business context and workflow state.
 
-CoCreateAI provides reasoning and content generation.
+CoCreateAgent connects configured model inference with application capabilities.
 
 CoCreateMCP provides access to the authorized tools needed to execute operations.
 
@@ -542,27 +561,27 @@ It can use CoCreateServer's existing capabilities.
 
 ### Declarative AI Interfaces
 
-CoCreateAI includes application-integrated AI chat functionality built around CoCreateJS's declarative development model.
+CoCreateAgent can power application-integrated AI experiences, including declarative chat interfaces, through the configured client, server, and model integrations.
 
 Developers can create AI experiences that fit naturally into application interfaces, including dashboards, business tools, administrative systems, and application builders.
 
 ### Model-Agnostic Connectivity
 
-CoCreateAI is designed to work with configurable AI providers and compatible models.
+CoCreateAgent is model-agnostic and works with providers and compatible models configured for the deployment.
 
-Its application capabilities and runtime tools are not intended to depend permanently on one AI provider.
+Its application capabilities and runtime tools are separate from any one inference provider. Provider support depends on the configured integrations.
 
-### One Intelligence, Many Roles
+### One Agent, Many Roles
 
-A single connected AI experience can assist with different responsibilities across the same application environment.
+A single connected Agent experience can assist with different responsibilities across the same application environment.
 
 It can reason about business data, work with application interfaces, invoke APIs, coordinate workflows, and interact with distributed infrastructure.
 
 These capabilities remain subject to the tools available, the permissions granted, and the operational controls configured by the application.
 
-**One intelligence. Any role. Every task.**
+**Understand and orchestrate.**
 
-**Package:** `@cocreate/ai`
+**Package:** `@cocreate/agent`
 
 ---
 
@@ -572,13 +591,13 @@ These capabilities remain subject to the tools available, the permissions grante
 
 CoCreateJS connects application development, business operations, and infrastructure through one runtime ecosystem.
 
-CoCreateAI extends that environment by allowing intelligent agents to work with the same capabilities used by applications and developers.
+CoCreateAgent extends that environment by allowing intelligent agents to work with the same capabilities used by applications and developers.
 
 ```text
                      User or Team
                           |
                           v
-                      CoCreateAI
+                      CoCreateAgent
                           |
                  Understand Objective
                           |
@@ -616,7 +635,7 @@ CoCreateAI extends that environment by allowing intelligent agents to work with 
 
 ### A Connected Application Environment
 
-The value of CoCreateAI comes from the capabilities available through CoCreateServer.
+The value of CoCreateAgent comes from the authorized capabilities available through CoCreateServer and connected integrations.
 
 Applications may already contain:
 
@@ -652,7 +671,7 @@ An organization might use the same CoCreateJS environment to:
 - Scale infrastructure
 - Execute scheduled automation
 
-CoCreateAI can provide an intelligent interface across those capabilities.
+CoCreateAgent can provide an intelligent interface across those capabilities when the required tools, models, and permissions are configured.
 
 Instead of requiring a different disconnected AI integration for every department, compatible tools can expose application operations through a shared architecture.
 
@@ -716,9 +735,9 @@ Compatible external AI clients can connect to CoCreateMCP and interact with the 
 
 This allows developers and organizations to use AI tools they already prefer.
 
-### CoCreateAI Integration
+### CoCreateAgent Integration
 
-CoCreateAI can use the same MCP-based capability model to interact with application and server operations.
+CoCreateAgent owns inference and tool execution in the runtime; CoCreateMCP adapts authorized Agent capabilities for compatible external clients.
 
 A shared tool interface allows AI models and application capabilities to evolve independently.
 
@@ -790,41 +809,31 @@ The AI interacts with supported application and database capabilities through Co
 
 ## CoCreateDB — Native Data and Indexing
 
-CoCreateDB is a storage-agnostic JavaScript database engine built around first-class indexing.
-
-It provides a native persistence option for CoCreateJS applications while remaining an independently useful database project.
+CoCreateDB is a local-first JavaScript document database with rich queries, automatic indexing, configurable roots, and a common CRUD interface. It runs in Node.js and browsers and keeps its working set in memory, with persistence adapters for the built-in filesystem and browser OPFS. It is an independently useful database project and an optional CoCreateJS capability.
 
 ### Documents and Storage
 
-CoCreateDB is designed to persist JSON documents using configurable storage backends, including local filesystems and cloud object storage.
-
-Collections can be represented through storage directories or equivalent namespaces.
+The current implementation uses an in-memory working set and a replaceable persistence resource. Built-in persistence supports the filesystem and browser Origin Private File System (OPFS). Persistence, recovery, and memory pressure relief use this resource; arbitrary cloud object storage should not be assumed unless an adapter is supplied.
 
 ### First-Class Indexing
 
-Its indexing architecture organizes data by database, array, and key.
-
-Indexes are segmented and maintain metadata that can support efficient lookup, filtering, and ordering.
-
-The architecture emphasizes minimizing unnecessary document reads and making indexing primitives independently accessible.
+CoCreateDB automatically indexes scalar values, including nested keys using dot notation. Indexes reference the original live objects. Queries support indexed equality and range selection, AND/OR/NOR filters, multi-field sorting, and pagination.
 
 ### Runtime Integration
 
 CoCreateDB integrates with CoCreateServer, allowing application operations and authorized tools to interact with data through the runtime.
 
-This also creates opportunities for AI-assisted database exploration, index inspection, and query analysis.
+Application operations and tools can use CoCreateDB through the runtime. Data access remains subject to the host application's authorization and deployment configuration.
 
 ### Distributed Data
 
-CoCreateDB's architecture includes work toward distributed synchronization, on-demand caching, patch-based updates, and replica coordination.
-
-The supported consistency and recovery guarantees depend on the implementation and deployment configuration.
+The current `Next` branch is under active development. Its README states that persistence receives leaf, branch, and configuration operations, while complete external durability, distributed acquisition, and production integration remain separate work. Client/server synchronization and on-demand retrieval are architectural directions, not guarantees to assume for production deployments.
 
 ### Optional by Design
 
-CoCreateDB is not required to use CoCreateServer.
+CoCreateDB is not required to use CoCreateServer. Developers can choose native storage or continue using their preferred supported database provider.
 
-Developers can choose native storage or continue using their preferred supported database provider.
+The current tree selector is stored as `_tree`; `root` remains an ordinary application property. DB requests use the database operation field expected by the installed runtime, and the package documentation is the reference for client/server request and response shapes.
 
 **Repository:** [CoCreateJS/db](https://github.com/CoCreateJS/db)
 
@@ -926,9 +935,11 @@ CoCreateClient supports applications built with standard web technologies that c
 
 CoCreateJS uses structured operations to coordinate application behavior.
 
-CoCreateAST provides a foundation for expressing executable logic and workflows as data.
+CoCreate Evaluate provides structured AST execution across supported environments; the Workflow module uses it to execute organization-scoped workflow records.
 
 ### Applications as Structured Systems
+
+Application-specific behavior can be composed from reusable runtime primitives. Processes such as registration, sign-in, account recovery, onboarding, and customer management can be represented as workflows that call existing data, authentication, authorization, notification, API, and event capabilities. The workflow is the application-specific composition; a dedicated module or endpoint is still an option when it is needed.
 
 Application definitions can include:
 
@@ -943,6 +954,8 @@ Application definitions can include:
 - Infrastructure definitions
 
 ### Workflow Execution
+
+The Workflow module executes organization-scoped workflow records using CoCreate Evaluate's structured AST format. Declarative workflow definitions can coordinate existing runtime operations without requiring each business process to become a custom server module. The available operators depend on the host runtime and configured integrations.
 
 A workflow may coordinate multiple operations:
 
@@ -1030,9 +1043,17 @@ The architecture supports workflows for:
 
 Availability depends on the installed modules and provider integrations.
 
+### DNS Placement, Proxying, and Distributed Communication
+
+CoCreateDNS is the authoritative DNS layer. Its optional selection hook can choose a nonempty subset of A/AAAA records already present in the authoritative answer, including destinations selected by geographic metadata or deployment policy. The DNS response helps a client choose an application address; after resolution, the client connects directly to that destination. DNS does not carry the application traffic.
+
+TCP proxying is a separate transport role and may be enabled or disabled independently. Cluster and Socket coordinate processes and carry distributed messages; neither is the authoritative DNS answer nor the direct client application connection.
+
+Together, DNS, Cluster, Socket, DB, Autoscaler, and configured cloud integrations can support geographic application placement, distributed server communication, data availability, and dynamic scaling. These are composed deployment capabilities: data synchronization and durability, provider lifecycle operations, routing inputs, eligibility, health checks, and policies depend on the actual modules and configuration. Returning eligible application addresses directly can avoid an unnecessary proxy hop and reduce proxy bandwidth and compute overhead. DNS caching means placement generally changes with DNS cache and TTL behavior, not on every request.
+
 ### AI-Assisted Operations
 
-CoCreateAI can interact with exposed runtime tools to help analyze infrastructure and coordinate authorized operations.
+CoCreateAgent can use configured and authorized runtime tools to help analyze infrastructure and coordinate operations.
 
 For example, an agent could compare traffic density, regional latency, and existing server capacity before proposing a deployment.
 
@@ -1075,23 +1096,21 @@ Modules can be imported when needed:
 
 ```javascript
 await import('@cocreate/users');
-await import('@cocreate/organizations');
 await import('@cocreate/notification');
 ```
 
 ### Extensible Runtime
 
-CoCreateServer allows developers to add custom routes, operations, services, and integrations.
+CoCreateServer allows developers to define database-backed file endpoints, operations, services, and integrations.
 
 ```javascript
-server.routes.set('/api/custom', async (req, res) => {
-  res.writeHead(200, {
-    'Content-Type': 'application/json'
-  });
-
-  res.end(JSON.stringify({
-    message: 'Hello from CoCreateServer'
-  }));
+await server.db.execute({
+  execute: 'db.object.create',
+  array: 'files',
+  object: [{
+    host: ['*'], pathname: '/api/custom', src: '{"message":"Hello from CoCreateServer"}',
+    'content-type': 'application/json'
+  }]
 });
 ```
 
@@ -1115,7 +1134,7 @@ This allows developers to extend the AI-accessible functionality of an applicati
              +-----------------+-----------------+
              |                 |                 |
              v                 v                 v
-       CoCreateClient    CoCreateServer      CoCreateAI
+       CoCreateClient    CoCreateServer      CoCreateAgent
              |                 |                 |
         Build & UI        Execute & Run     Understand & Act
              |                 |                 |
@@ -1132,7 +1151,7 @@ This allows developers to extend the AI-accessible functionality of an applicati
              +-----------------+-----------------+
              |                 |                 |
              v                 v                 v
-         CoCreateDB       CoCreateMCP       CoCreateAST
+         CoCreateDB       CoCreateMCP       CoCreate Evaluate
              |                 |                 |
         Data / Indexes    AI Tool Access    Workflows
         Persistence       Tool Discovery    Automation
@@ -1149,7 +1168,7 @@ This allows developers to extend the AI-accessible functionality of an applicati
 
 This diagram represents the conceptual product architecture rather than a strict runtime dependency graph.
 
-CoCreateAI and external AI clients can access authorized runtime capabilities through CoCreateMCP.
+CoCreateAgent and external AI clients can access authorized runtime capabilities through CoCreateMCP.
 
 CoCreateServer provides execution and infrastructure capabilities.
 
@@ -1312,7 +1331,7 @@ CoCreateJS is developed by **CoCreate** and organized under the [CoCreateJS GitH
 
 **[CoCreateJS](https://github.com/CoCreateJS/CoCreateJS)**
 
-The main project repository and global documentation for the CoCreateJS ecosystem.
+The main project repository and global documentation for the CoCreateJS ecosystem. The GitHub organization profile is maintained in the [CoCreateJS/.github](https://github.com/CoCreateJS/.github) repository.
 
 ### Primary Pillars
 
@@ -1320,7 +1339,7 @@ The main project repository and global documentation for the CoCreateJS ecosyste
 |---|---|---|
 | **CoCreateClient** | [CoCreateJS/client](https://github.com/CoCreateJS/client) | `@cocreate/client` |
 | **CoCreateServer** | [CoCreateJS/server](https://github.com/CoCreateJS/server) | `@cocreate/server` |
-| **CoCreateAI** | CoCreateJS organization | `@cocreate/ai` |
+| **CoCreateAgent** | [CoCreateJS/agent](https://github.com/CoCreateJS/agent) | `@cocreate/agent` |
 
 ### Supporting Technologies
 
@@ -1328,19 +1347,20 @@ The main project repository and global documentation for the CoCreateJS ecosyste
 |---|---|
 | **[CoCreateDB](https://github.com/CoCreateJS/db)** | Native database engine and first-class indexing |
 | **CoCreateMCP** | MCP-compatible access to authorized runtime capabilities |
-| **CoCreateAST** | Structured workflow execution |
+| **CoCreate Evaluate** | Structured expressions and workflow execution |
 | **CoCreateKMS** | Key and secret management |
 | **CoCreateCluster** | Distributed execution and coordination |
 | **CoCreateCLI** | Development and operational commands |
 | **CoCreateDevice** | Cross-platform and device integrations |
 
-Additional modules and integrations are available through the organization and their respective packages.
+Additional modules and integrations are available through the organization and their respective packages:
 
----
+- [CoCreateAgent](https://github.com/CoCreateJS/agent) · `@cocreate/agent`
+- [CoCreateDNS](https://github.com/CoCreateJS/dns) · `@cocreate/dns`
+- [CoCreateWorkflow](https://github.com/CoCreateJS/workflow) · `@cocreate/workflow`
+- [CoCreateMCP](https://github.com/CoCreateJS/mcp) · `@cocreate/mcp`
 
-## Development Roadmap
-
-Follow the [CoCreateJS Master Roadmap](https://github.com/CoCreateJS/.github/blob/main/ROADMAP.md) for ecosystem-wide development objectives, production readiness, architectural improvements, and ongoing standards and security monitoring.
+The ecosystem also includes Authenticate, Authorize, API, Autoscaler, Cluster, Events, Evaluate, KMS, Notification, Service Worker, Socket, Worker, and CLI modules. Consult each repository for its current API and implementation status.
 
 ---
 
@@ -1349,7 +1369,6 @@ Follow the [CoCreateJS Master Roadmap](https://github.com/CoCreateJS/.github/blo
 CoCreateJS separates reusable runtime primitives from application-specific business behavior. Data structures, interfaces, permissions, workflows, events, configuration, and integrations define the application. The runtime executes common operations; configurable workflows compose those operations for a particular business. This lets teams develop new application concepts without necessarily creating a corresponding server module, controller, service, or custom API endpoint, while leaving custom code available whenever required.
 
 Capabilities and maturity differ by module. In particular, CoCreateDB's current `Next` development branch is not yet a production release: its module README identifies complete external durability, distributed acquisition, and production integration as unfinished. For DNS, Autoscaler, cloud services, and Agent integrations, verify the module documentation and deployment configuration before assuming a provider-specific capability is available.
-
 
 ## Contributing
 
@@ -1402,6 +1421,11 @@ For commercial licensing, enterprise support, integrations, or deployment inquir
 - **CoCreateClient:** https://github.com/CoCreateJS/client
 - **CoCreateServer:** https://github.com/CoCreateJS/server
 - **CoCreateDB:** https://github.com/CoCreateJS/db
+- **CoCreateAgent:** https://github.com/CoCreateJS/agent
+- **CoCreateDNS:** https://github.com/CoCreateJS/dns
+- **CoCreateWorkflow:** https://github.com/CoCreateJS/workflow
+- **CoCreateMCP:** https://github.com/CoCreateJS/mcp
+- **Organization profile source:** https://github.com/CoCreateJS/.github
 - **Contact:** [info@cocreatejs.com](mailto:info@cocreatejs.com)
 
 ---
@@ -1416,7 +1440,7 @@ From the first line of HTML to distributed infrastructure, CoCreateJS brings app
 
 **CoCreateServer** executes and operates the application.
 
-**CoCreateAI** connects intelligence to the people, processes, and capabilities behind it.
+**CoCreateAgent** connects intelligence to the people, processes, and capabilities behind it.
 
 Together, they enable developers, teams, and intelligent agents to build applications, automate business operations, and manage infrastructure through one connected ecosystem.
 
