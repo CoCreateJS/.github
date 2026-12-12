@@ -79,6 +79,10 @@ module.exports = {
             "path": "./modules/cache",
             "repo": "https://github.com/CoCreateJS/cache.git"
         },
+        "canvas": {
+            "path": "./modules/canvas",
+            "repo": "https://github.com/CoCreateJS/canvas.git"
+        },
         "cli": {
             "path": "./modules/cli",
             "repo": "https://github.com/CoCreateJS/cli.git",

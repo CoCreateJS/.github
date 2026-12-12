@@ -400,3 +400,7 @@
 [submodule "modules/send"]
 	path = modules/send
 	url = https://github.com/CoCreateJS/send.git
+[submodule "modules/canvas"]
+	path = modules/canvas
+	url = https://github.com/CoCreateJS/canvas.git
+	branch = dev
