@@ -21,6 +21,8 @@ Authoritative, unranked inventory of architectural development and initial valid
 - B.6 Development — Geospatial bounding box, radius, polygon and proximity ordering; verify implementation coverage.
 - B.7 Development — Numeric-array vector storage and indexed selection/similarity capabilities; define DB/Evaluate boundary.
 
+- B.8 Development — Declarative document evaluation boundaries (coordinate B.4 and C.3). Store unwrapped expressions as data by default; `$evaluate` executes on create/update and stores the result; `$read` preserves its expression on write and evaluates on retrieval without mutating stored data. Support nested objects/arrays, shared Evaluate operators and authorized asynchronous dot-notation methods (e.g. `$db.execute` with native payloads). Preserve native CRUD filter/update semantics and raw expressions in persistence/import/export; define raw reads, authorization, recursion limits, error handling, response extraction and dynamic-field indexing semantics. Validate mixed evaluation lifecycles and bootstrap safety before using for persistence discovery.
+
 Retain independently addressable tree/branch/leaf filesystem and object-storage architecture, lazy retrieval and eviction.
 
 ## C — Evaluate and OperatorJS
