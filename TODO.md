@@ -23,6 +23,7 @@ Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENAN
 
 ## Database and computation
 - [ ] B.1/B.2 Verify distributed awareness and persistence configuration/recovery.
+- [ ] Implement native durable-storage `db.persistence.import` and `db.persistence.export` with exactly two scopes: entire DB or optional `organizationId`. Import via paginated recursive object listing and bounded concurrent GET-to-local-file transfers; export via incremental recursive `fs.opendir` traversal and bounded concurrent file-to-PUT transfers. Preserve native paths and contents, avoid CRUD/index rebuilding and full inventories in memory, stream where supported, coordinate distributed export coverage and pending memory writes, and protect against stale overwrites during active mutations. Keep provider snapshots/backups and awareness/activity recovery separate.
 - [ ] B.4/B.5 Verify inline Evaluate and atomic filtered CRUD across workers/servers.
 - [ ] B.6/B.7/C.4/E.2/E.3 Reconcile geospatial/vector implementation and regression evidence, including recent bounded-sort improvements.
 - [ ] C.1–C.3/C.5 Reconcile Evaluate/OperatorJS integration and outstanding regression failures.
