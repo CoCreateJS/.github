@@ -17,6 +17,9 @@ Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENAN
 - [ ] G.1/G.5–G.7 Validate final bundle, dependencies, clean-host startup and performance baseline.
 - [ ] A.1/A.2/A.5/A.6 Reconcile Socket, Send, State, Cluster and TLS/DNS lifecycle changes against committed source and integration tests.
 - [ ] E.4 Validate provisioning, drain and removal lifecycle.
+- [ ] Audit Send/Socket delivery failure handling: verify Socket retry, acknowledgement, timeout and queue limits; review HTTP Fetch timeouts, bounded opt-in retries and per-destination failure isolation. Distinguish replayable requests from CRUD state reconciliation; prevent duplicate non-idempotent execution.
+- [ ] Design recipient-owned durable recovery queues keyed by server ID for messages requiring execution after retry exhaustion or memory pressure; verify durable handoff, acknowledgement, retention and node retirement.
+- [ ] Audit the existing activities array for incremental server recovery: capture sufficient resource changes, durable per-server checkpoints, ordering/version safeguards and retention; reconcile only affected local resources on reconnect or restart, avoiding full-node replication and routine full-database scans.
 
 ## Database and computation
 - [ ] B.1/B.2 Verify distributed awareness and persistence configuration/recovery.
