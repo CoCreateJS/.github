@@ -1,5 +1,5 @@
 # CoCreateJS Immediate To-do
-Revision 5 — 2026-12-14
+Revision 6 — 2026-12-14
 
 Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENANCE.md](MAINTENANCE.md) for standing responsibilities. Preserve roadmap IDs; priorities are provisional.
 
@@ -16,6 +16,9 @@ Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENAN
 - [ ] A.3/A.4/F.4 Independently validate native QUIC and HTTP/3 interoperability.
 - [ ] G.1/G.5–G.7 Validate final bundle, dependencies, clean-host startup and performance baseline.
 - [ ] A.1/A.2/A.5/A.6 Reconcile Socket, Send, State, Cluster and TLS/DNS lifecycle changes against committed source and integration tests.
+- [ ] Adopt the standard TLS default configuration, config.get() and config.query() conventions. Configure certificate providers, API endpoint or workflow execution, provider selection, ordering and fallback; resolve provider account information and credentials through the configured integration rather than embedding provider-specific account management in TLS.
+- [ ] Make TLS certificate acquisition provider-agnostic through two configurable operations: request authorization (return required DNS TXT record names/values, persistence or cleanup requirements and opaque provider/order context), then complete issuance through the same provider after TXT resolution (return the issued certificate). Keep account registration, authentication, ACME orders, challenge formats, verification, polling and finalization in API endpoints or workflows; support multiple TXT records for apex/wildcard authorization without hard-coded provider logic.
+- [ ] Preserve the natural TLS lifecycle: reuse matching TXT records, provision missing records through DB, resolve once after provisioning and return if unresolved; let subsequent eligible certificate checks restart acquisition without dedicated DNS retry loops. Preserve persistent records and clean up only integration-owned temporary records as appropriate. Keep certificate storage, expiration, renewal and activation in TLS; validate configurable provider execution, fallback, order continuity and live issuance/renewal before release.
 - [ ] E.4 Validate provisioning, drain and removal lifecycle.
 - [ ] Audit Send/Socket delivery failure handling: verify Socket retry, acknowledgement, timeout and queue limits; review HTTP Fetch timeouts, bounded opt-in retries and per-destination failure isolation. Distinguish replayable requests from CRUD state reconciliation; prevent duplicate non-idempotent execution.
 - [ ] Design recipient-owned durable recovery queues keyed by server ID for messages requiring execution after retry exhaustion or memory pressure; verify durable handoff, acknowledgement, retention and node retirement.
