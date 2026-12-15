@@ -42,8 +42,8 @@
 	path = modules/autoscaler
 	url = https://github.com/CoCreateJS/autoscaler.git
 
-[submodule "modules/evaluate"]
-	path = modules/evaluate
+[submodule "core"]
+	path = core
 	url = https://github.com/CoCreateJS/evaluate.git
 
 [submodule "modules/cache"]
