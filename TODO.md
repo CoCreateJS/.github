@@ -1,5 +1,5 @@
 # CoCreateJS Immediate To-do
-Revision 6 — 2026-12-14
+Revision 7 — 2026-12-16
 
 Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENANCE.md](MAINTENANCE.md) for standing responsibilities. Preserve roadmap IDs; priorities are provisional.
 
@@ -34,7 +34,14 @@ Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENAN
 - [ ] Complete regression and performance validation of the simplified DB and organization eviction lifecycle.
 - [ ] Remove persistence.close() and the awareness closing flag; expose existing idle() as observation of natural queue completion, clean up callers and verify continued operation after idle.
 - [ ] Implement native durable-storage `db.persistence.import` and `db.persistence.export` with exactly two scopes: entire DB or optional `organizationId`. Import via paginated recursive object listing and bounded concurrent GET-to-local-file transfers; export via incremental recursive `fs.opendir` traversal and bounded concurrent file-to-PUT transfers. Preserve native paths and contents, avoid CRUD/index rebuilding and full inventories in memory, stream where supported, coordinate distributed export coverage and pending memory writes, and protect against stale overwrites during active mutations. Keep provider snapshots/backups and awareness/activity recovery separate.
-- [ ] B.4/B.5 Verify inline Evaluate and atomic filtered CRUD across workers/servers.
+- [ ] B.4 Implement the declarative DB evaluation lifecycle using the existing Evaluate engine and operator registry, without a separate aggregation engine.
+  - Pre-evaluation remains the caller's responsibility (declarative HTML, JavaScript or Evaluate); persist AST expressions unchanged.
+  - `filter.evaluate`: execute inline for each native-query match; only an explicit boolean true includes the document. False or any other result excludes it without discarding authorized accumulation or other evaluation effects. Support shared request-scoped context across documents and final evaluation.
+  - Stored `$evaluate`: resolve explicitly wrapped expressions on read and replace the wrapper with its result in the returned data, without mutating persisted data. Return unwrapped AST unchanged; support raw reads for editing.
+  - Root `evaluate`: execute once against the completed response, with access to accumulated context, supporting aggregation, transformation and custom result shapes.
+  - Audit existing Evaluate return/context semantics; define ordering relative to query, sort, group, projection and pagination. Validate authorization and tenant isolation, recursion protection, safe nested DB operations and shared context. Preserve the no-evaluation fast path; benchmark response latency and operations per second against dev, with indexing performance as a secondary metric.
+  - First application — DNS declarative routing: store `$evaluate` expressions in A/AAAA records to query active, healthy, eligible servers by organization and return arrays of IPv4/IPv6 addresses respectively. Support configurable affinity, geography, utilization, connection count, weighting, round robin (with appropriate state), grouping and ordered fallback through DB/Evaluate. Use existing server lifecycle records as the authoritative source; avoid separately maintained IP lists and specialized DNS routing engines. Preserve static records, validate address arrays and account for DNS TTL and distributed state propagation.
+- [ ] B.5 Verify atomic filtered CRUD across workers/servers.
 - [ ] B.6/B.7/C.4/E.2/E.3 Reconcile geospatial/vector implementation and regression evidence, including recent bounded-sort improvements.
 - [ ] C.1–C.3/C.5 Reconcile Evaluate/OperatorJS integration and outstanding regression failures.
 
