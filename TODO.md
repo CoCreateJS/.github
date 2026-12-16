@@ -1,5 +1,5 @@
 # CoCreateJS Immediate To-do
-Revision 9 — 2026-12-16
+Revision 10 — 2026-12-16
 
 Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENANCE.md](MAINTENANCE.md) for standing responsibilities. Preserve roadmap IDs; priorities are provisional.
 
@@ -15,7 +15,7 @@ Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENAN
 - [ ] G.2–G.4 Verify three application distributions, startup and exact-byte release promotion. QUIC-enabled Node.js x64/ARM64 builds are complete and reported working in development; ongoing runtime upkeep is tracked in MAINTENANCE.md M.5.
 - [x] A.3/A.4/F.4 Native QUIC and HTTP/1.1, HTTP/2 and HTTP/3 interoperability — implementation and working operation confirmed by maintainer (2026-12-16). Ongoing protocol monitoring and interoperability regression coverage remain in MAINTENANCE.md M.1/M.5.
 - [ ] G.1/G.5–G.7 Validate final bundle, dependencies, clean-host startup and performance baseline.
-- [ ] A.1/A.2/A.5/A.6 Reconcile Socket, Send, State, Cluster and TLS/DNS lifecycle changes against committed source and integration tests.
+- [ ] A.1/A.2/A.5/A.6 Review the remaining Cluster manager and repository components. Identify their current responsibilities, consumers and overlap with the existing runtime modules; decide whether to retain, relocate, consolidate or remove each component before implementation. Socket, Send, State and TLS lifecycle reconciliation is complete per maintainer confirmation.
 - [ ] Adopt the standard TLS default configuration, config.get() and config.query() conventions. Configure certificate providers, API endpoint or workflow execution, provider selection, ordering and fallback; resolve provider account information and credentials through the configured integration rather than embedding provider-specific account management in TLS.
 - [ ] Make TLS certificate acquisition provider-agnostic through two configurable operations: request authorization (return required DNS TXT record names/values, persistence or cleanup requirements and opaque provider/order context), then complete issuance through the same provider after TXT resolution (return the issued certificate). Keep account registration, authentication, ACME orders, challenge formats, verification, polling and finalization in API endpoints or workflows; support multiple TXT records for apex/wildcard authorization without hard-coded provider logic.
 - [ ] Preserve the natural TLS lifecycle: reuse matching TXT records, provision missing records through DB, resolve once after provisioning and return if unresolved; let subsequent eligible certificate checks restart acquisition without dedicated DNS retry loops. Preserve persistent records and clean up only integration-owned temporary records as appropriate. Keep certificate storage, expiration, renewal and activation in TLS; validate configurable provider execution, fallback, order continuity and live issuance/renewal before release.
