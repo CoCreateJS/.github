@@ -1,5 +1,5 @@
 # CoCreateJS Immediate To-do
-Revision 8 — 2026-12-16
+Revision 9 — 2026-12-16
 
 Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENANCE.md](MAINTENANCE.md) for standing responsibilities. Preserve roadmap IDs; priorities are provisional.
 
@@ -13,7 +13,7 @@ Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENAN
 
 ## Runtime and networking
 - [ ] G.2–G.4 Verify three application distributions, startup and exact-byte release promotion. QUIC-enabled Node.js x64/ARM64 builds are complete and reported working in development; ongoing runtime upkeep is tracked in MAINTENANCE.md M.5.
-- [ ] A.3/A.4/F.4 Independently validate native QUIC and HTTP/3 interoperability.
+- [x] A.3/A.4/F.4 Native QUIC and HTTP/1.1, HTTP/2 and HTTP/3 interoperability — implementation and working operation confirmed by maintainer (2026-12-16). Ongoing protocol monitoring and interoperability regression coverage remain in MAINTENANCE.md M.1/M.5.
 - [ ] G.1/G.5–G.7 Validate final bundle, dependencies, clean-host startup and performance baseline.
 - [ ] A.1/A.2/A.5/A.6 Reconcile Socket, Send, State, Cluster and TLS/DNS lifecycle changes against committed source and integration tests.
 - [ ] Adopt the standard TLS default configuration, config.get() and config.query() conventions. Configure certificate providers, API endpoint or workflow execution, provider selection, ordering and fallback; resolve provider account information and credentials through the configured integration rather than embedding provider-specific account management in TLS.
