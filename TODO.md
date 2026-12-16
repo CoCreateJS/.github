@@ -1,5 +1,5 @@
 # CoCreateJS Immediate To-do
-Revision 7 — 2026-12-16
+Revision 8 — 2026-12-16
 
 Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENANCE.md](MAINTENANCE.md) for standing responsibilities. Preserve roadmap IDs; priorities are provisional.
 
@@ -12,7 +12,7 @@ Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENAN
 - [ ] T.6 Test end-to-end notification ingestion, retries, missed-event reconciliation and alerting; verify actual subscriptions and maintain source inventory.
 
 ## Runtime and networking
-- [ ] G.2–G.4 Verify x64/arm64 QUIC-enabled Node releases, three application distributions, startup and exact-byte release promotion.
+- [ ] G.2–G.4 Verify three application distributions, startup and exact-byte release promotion. QUIC-enabled Node.js x64/ARM64 builds are complete and reported working in development; ongoing runtime upkeep is tracked in MAINTENANCE.md M.5.
 - [ ] A.3/A.4/F.4 Independently validate native QUIC and HTTP/3 interoperability.
 - [ ] G.1/G.5–G.7 Validate final bundle, dependencies, clean-host startup and performance baseline.
 - [ ] A.1/A.2/A.5/A.6 Reconcile Socket, Send, State, Cluster and TLS/DNS lifecycle changes against committed source and integration tests.
