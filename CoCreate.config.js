@@ -72,7 +72,7 @@ module.exports = {
             ]
         },
         "evaluate": {
-            "path": "./modules/evaluate",
+            "path": "./core",
             "repo": "https://github.com/CoCreateJS/evaluate.git"
         },
         "cache": {
