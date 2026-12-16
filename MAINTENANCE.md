@@ -1,5 +1,5 @@
 # CoCreateJS Maintenance
-Revision 1 — 2026-12-12
+Revision 2 — 2026-12-16
 
 Permanent monitoring and upkeep responsibilities, not a recurring mandate to rewrite stable code. Initial implementation and acceptance remain in [ROADMAP.md](ROADMAP.md) and [TODO.md](TODO.md). Reopen actionable work only on evidence.
 
@@ -33,7 +33,7 @@ Continuously measure consumer-facing end-to-end latency, startup, memory, CPU, t
 Monitor vulnerabilities, authorization, token expiry/revocation, encryption, DEK/KEK rotation, root-key recovery, backups, persistence integrity, distributed consistency and operational incidents. Verify recovery and interoperability when evidence warrants. Keep sensitive findings private.
 
 ## M.5 Compatibility, testing and distribution
-Maintain regression tests, independent protocol interoperability, browser/runtime compatibility, clean-host startup, x64/arm64 distribution integrity and reproducible release promotion. Monitor upstream Node changes and QUIC support; preserve upstream fork synchronization.
+Maintain regression tests, independent protocol interoperability, browser/runtime compatibility, clean-host startup, x64/arm64 distribution integrity and reproducible release promotion. Maintain the CoCreate Node.js fork and QUIC-enabled x64 (x86-64/AMD64) and ARM64 (AArch64) release artifacts. Track upstream Node.js releases, security advisories, API changes, deprecations and removals, and native QUIC implementation/API/build changes. Keep the fork synchronized with upstream, assess compatibility across CoCreate modules, and rebuild and validate both architectures when adopting runtime updates. Verify QUIC availability, regression tests and release integrity before promotion. The initial builds are complete and reported working in development; independent protocol acceptance remains in TODO.md. Use official upstream notifications through M.1/M.2 and open actionable tasks only when changes warrant them.
 
 ## M.6 Documentation and ecosystem
 Maintain accurate APIs, README files, examples, GitHub/npm metadata, discovery and package lifecycle/deprecation. Review dependency and module integration health.
