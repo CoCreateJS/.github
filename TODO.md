@@ -1,5 +1,5 @@
 # CoCreateJS Immediate To-do
-Revision 11 — 2026-12-16
+Revision 12 — 2026-12-17
 
 Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENANCE.md](MAINTENANCE.md) for standing responsibilities. Preserve roadmap IDs; priorities are provisional.
 
@@ -59,5 +59,7 @@ Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENAN
 
 ## Client and application
 - [ ] H.1 Validate recent Canvas, Render, Elements, Events and Notification/badging changes in integrated environments; verify commits, browser tests and obsolete package deprecation.
+
+- [ ] Components / Elements — Audit `hrefHandler.js` link disabling: verify whether document-level capture-phase `preventDefault()` interferes with native DOM default actions or interaction lifecycles (checkboxes, radios, labels, form submission/reset, file pickers and iframe controls). Compare native and CoCreate-managed interactions with links enabled and disabled; preserve existing Website Builder behavior and change only confirmed incompatibilities.
 
 Reported local progress is not proof of release readiness. Close tasks only with relevant source/version and test evidence; retain history in Git. Keep sensitive findings private.
