@@ -117,10 +117,6 @@
 	path = modules/file
 	url = https://github.com/CoCreateJS/file.git
 
-[submodule "modules/filter"]
-	path = modules/filter
-	url = https://github.com/CoCreateJS/filter.git
-
 [submodule "modules/fullscreen"]
 	path = modules/fullscreen
 	url = https://github.com/CoCreateJS/fullscreen.git

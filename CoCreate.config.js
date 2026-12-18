@@ -171,10 +171,6 @@ module.exports = {
             "path": "./modules/file",
             "repo": "https://github.com/CoCreateJS/file.git"
         },
-        "filter": {
-            "path": "./modules/filter",
-            "repo": "https://github.com/CoCreateJS/filter.git"
-        },
         "fullscreen": {
             "path": "./modules/fullscreen",
             "repo": "https://github.com/CoCreateJS/fullscreen.git"
