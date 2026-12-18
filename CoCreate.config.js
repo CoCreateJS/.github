@@ -14,10 +14,6 @@ module.exports = {
             "path": "./app",
             "repo": "https://github.com/CoCreateJS/app.git"
         },
-        "app-template": {
-            "path": "./app-template",
-            "repo": "https://github.com/CoCreateJS/app-template.git"
-        },
         "client": {
             "path": "./client",
             "repo": "https://github.com/CoCreateJS/client.git",
