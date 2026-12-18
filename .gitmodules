@@ -10,10 +10,6 @@
 	path = server
 	url = https://github.com/CoCreateJS/server.git
 
-[submodule "modules/actions"]
-	path = modules/actions
-	url = https://github.com/CoCreateJS/Actions.git
-
 [submodule "modules/api"]
 	path = modules/api
 	url = https://github.com/CoCreateJS/api.git
@@ -96,10 +92,6 @@
 [submodule "modules/editor"]
 	path = modules/editor
 	url = https://github.com/CoCreateJS/editor.git
-
-[submodule "modules/element-prototype"]
-	path = modules/element-prototype
-	url = https://github.com/CoCreateJS/element-prototype.git
 
 [submodule "modules/elements"]
 	path = modules/elements

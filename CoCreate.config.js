@@ -30,10 +30,6 @@ module.exports = {
         }
     },
     "modules": {
-        "actions": {
-            "path": "./modules/actions",
-            "repo": "https://github.com/CoCreateJS/actions.git"
-        },
         "api": {
             "path": "./modules/api",
             "repo": "https://github.com/CoCreateJS/api.git"
@@ -146,10 +142,6 @@ module.exports = {
         "editor": {
             "path": "./modules/editor",
             "repo": "https://github.com/CoCreateJS/editor.git"
-        },
-        "element-prototype": {
-            "path": "./modules/element-prototype",
-            "repo": "https://github.com/CoCreateJS/element-prototype.git"
         },
         "elements": {
             "path": "./modules/elements",
