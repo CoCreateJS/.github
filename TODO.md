@@ -1,5 +1,5 @@
 # CoCreateJS Immediate To-do
-Revision 12 — 2026-12-17
+Revision 13 — 2026-12-19
 
 Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENANCE.md](MAINTENANCE.md) for standing responsibilities. Preserve roadmap IDs; priorities are provisional.
 
@@ -53,6 +53,8 @@ Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENAN
 - [ ] B.5 Verify atomic filtered CRUD across workers/servers.
 - [ ] B.6/B.7/C.4/E.2/E.3 Reconcile geospatial/vector implementation and regression evidence, including recent bounded-sort improvements.
 - [ ] C.1–C.3/C.5 Reconcile Evaluate/OperatorJS integration and outstanding regression failures.
+- [ ] Complete and consolidate the current Evaluate optimization checkpoints before introducing lazy dependency resolution. Validate correctness and performance with Codex, retain successful micro-commits, and merge approved changes into dev to establish a stable baseline. Prioritize asynchronous execution throughput while preserving synchronous getAttribute() behavior.
+- [ ] Investigate configurable execution-time lazy dependency resolution in Evaluate after the optimization baseline is accepted. Support browser and server environments through their existing operator/reference resolution paths; preserve native Node module lazy getters and reuse initialized server services. Browser candidates include Worker and Service Worker, resolved only when explicitly consumed, without artificial HTML attributes or eager imports. Distinguish this from the existing selector-driven CoCreate Lazy Loader and ordinary third-party imports; coordinate component identity and concurrent loading where paths overlap. Use explicitly configured import/resolver callbacks, not arbitrary expression-supplied module names. Preserve synchronous access to available dependencies, avoid asynchronous imports on the synchronous path, and avoid overhead on ordinary evaluation or loading unselected branches. Investigate the smallest viable implementation before committing to an API; validate string and structured expressions, receiver identity, failures, concurrent resolution, bundle splitting and baseline performance.
 
 ## Security and protocol acceptance
 - [ ] D.1–D.7 Reconcile identity workflows, token lifecycle, authorization, KMS rotation/recovery and production WebAuthn.
