@@ -161,10 +161,6 @@
 	path = modules/resize
 	url = https://github.com/CoCreateJS/resize.git
 
-[submodule "modules/scroll"]
-	path = modules/scroll
-	url = https://github.com/CoCreateJS/scroll.git
-
 [submodule "modules/scrollbar"]
 	path = modules/scrollbar
 	url = https://github.com/cocreatejs/scrollbar.git
