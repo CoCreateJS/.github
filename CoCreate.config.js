@@ -223,10 +223,6 @@ module.exports = {
             "path": "./modules/resize",
             "repo": "https://github.com/CoCreateJS/resize.git"
         },
-        "scroll": {
-            "path": "./modules/scroll",
-            "repo": "https://github.com/CoCreateJS/scroll.git"
-        },
         "scrollbar": {
             "path": "./modules/scrollbar",
             "repo": "https://github.com/CoCreateJS/scrollbar.git"
