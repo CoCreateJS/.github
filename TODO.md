@@ -1,5 +1,5 @@
 # CoCreateJS Immediate To-do
-Revision 14 — 2026-12-21
+Revision 15 — 2026-12-21
 
 Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENANCE.md](MAINTENANCE.md) for standing responsibilities. Preserve roadmap IDs; priorities are provisional.
 
@@ -35,11 +35,11 @@ Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENAN
 - [ ] Implement native durable-storage `db.persistence.import` and `db.persistence.export` with exactly two scopes: entire DB or optional `organizationId`. Import via paginated recursive object listing and bounded concurrent GET-to-local-file transfers; export via incremental recursive `fs.opendir` traversal and bounded concurrent file-to-PUT transfers. Preserve native paths and contents, avoid CRUD/index rebuilding and full inventories in memory, stream where supported, coordinate distributed export coverage and pending memory writes, and protect against stale overwrites during active mutations. Keep provider snapshots/backups and awareness/activity recovery separate.
 - [ ] B.4 Complete the declarative DB evaluation lifecycle using the existing Evaluate engine and operator registry, without a separate aggregation engine.
   - Pre-evaluation remains the caller's responsibility (declarative HTML, JavaScript or Evaluate); persist AST expressions unchanged.
-  - [x] Server `filter.evaluate`: native query/search, strict boolean true inclusion, native structured clone isolation, accepted response mutations, original caller payload, global sort/group/pagination, original resource awareness and projection. FE08 (`6b47c7b28a3c1f48ec93b3a7fc22651c672d868a`) passed 121/121 DB regression tests and focused functional checks, including nested DB reads. Validated on the experimental branch; promotion pending.
-  - [ ] Stored `$evaluate`: finalize the field evaluation and raw-read contract; wrappers currently remain unresolved.
+  - [x] Server `filter.evaluate`: native query/search, strict boolean true inclusion, native structured clone isolation, accepted response mutations, original caller payload, global sort/group/pagination, original resource awareness and projection. FE08 (`6b47c7b28a3c1f48ec93b3a7fc22651c672d868a`) passed 121/121 DB regression tests and focused functional checks, including nested DB reads. Promoted to DB dev and validated after synchronization.
+  - [x] Server stored `$evaluate`: structured wrappers and expression strings, terminal lossless structured indexes, native stored-value matching, persisted evaluation paths, mutation reconciliation and response-time resolution. No separate raw-read API introduced. DB dev `8c5c9898aff5b2da3c7efec1a0c179c7eb518546`, Utils dev `11a597a4df38cc16a77e965aa383ac526479e147`, Evaluate dev `ceda5b8a303831f7a8934e2e571eca55ef922ea5`: post-promotion DB 131/131, Utils query 93/93, setData 8/8, focused planner/stored-field 32/32 and nested DB execution passed (2026-12-21).
   - [ ] Validate external authorization, tenant isolation and recursion protection for executable expressions.
   - [ ] Browser evaluation and replica integration.
-  - [ ] Defer performance and scalability validation to the dedicated system-wide performance initiative.
+  - [ ] Dedicated performance and scalability optimization deferred until DB feature completion. PE01 baseline recorded (1k/10k objects, concurrency 1/4, five interleaved trials); ordinary performance accepted for feature development, with filter execution and structured indexing costs retained for later investigation.
   - First application — DNS declarative routing: store `$evaluate` expressions in A/AAAA records to query active, healthy, eligible servers by organization and return arrays of IPv4/IPv6 addresses respectively. Support configurable affinity, geography, utilization, connection count, weighting, round robin (with appropriate state), grouping and ordered fallback through DB/Evaluate. Use existing server lifecycle records as the authoritative source; avoid separately maintained IP lists and specialized DNS routing engines. Preserve static records, validate address arrays and account for DNS TTL and distributed state propagation.
 - [ ] B.5 Verify atomic filtered CRUD across workers/servers.
 - [ ] B.6/B.7/C.4/E.2/E.3 Reconcile geospatial/vector implementation and regression evidence, including recent bounded-sort improvements.
