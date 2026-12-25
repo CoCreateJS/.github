@@ -77,10 +77,6 @@
 	path = modules/css-parser
 	url = https://github.com/CoCreateJS/css-parser.git
 
-[submodule "modules/cursors"]
-	path = modules/cursors
-	url = https://github.com/CoCreateJS/cursors.git
-
 [submodule "modules/db"]
 	path = modules/db
 	url = https://github.com/CoCreateJS/db.git

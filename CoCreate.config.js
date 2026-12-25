@@ -109,9 +109,9 @@ module.exports = {
             "path": "./modules/coson",
             "repo": "https://github.com/CoCreateJS/coson.git"
         },
-        "crdt": {
-            "path": "./modules/crdt",
-            "repo": "https://github.com/CoCreateJS/crdt.git"
+        "collaboration": {
+            "path": "./modules/collaboration",
+            "repo": "https://github.com/CoCreateJS/collaboration.git"
         },
         "cron": {
             "path": "./modules/cron",
@@ -123,10 +123,6 @@ module.exports = {
         "css-parser": {
             "path": "./modules/css-parser",
             "repo": "https://github.com/CoCreateJS/css-parser.git"
-        },
-        "cursors": {
-            "path": "./modules/cursors",
-            "repo": "https://github.com/CoCreateJS/cursors.git"
         },
         "db": {
             "path": "./modules/db",
