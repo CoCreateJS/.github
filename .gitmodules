@@ -65,9 +65,9 @@
 	path = modules/contact-picker
 	url = https://github.com/CoCreateJS/contact-picker.git
 
-[submodule "modules/crdt"]
-	path = modules/crdt
-	url = https://github.com/CoCreateJS/crdt.git
+[submodule "modules/collaboration"]
+	path = modules/collaboration
+	url = https://github.com/CoCreateJS/collaboration.git
 
 [submodule "modules/cron"]
 	path = modules/cron
