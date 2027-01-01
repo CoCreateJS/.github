@@ -1,10 +1,10 @@
-# CoCreateJS
+# **CoCreateJS**
 
-### One build. Connects anything. Deploys everywhere.
+## **The application runtime for the AI era.**
+
+One build. Connects anything. Deploys everywhere.
 
 **An AI-native JavaScript ecosystem for building, connecting, deploying, and operating applications.**
-
-**The application runtime for the AI era.**
 
 CoCreateJS gives humans and intelligent agents a shared runtime for defining functional applications rather than repeatedly implementing their underlying infrastructure. Declarative HTML, structured expressions, data, permissions, and workflows compose reusable capabilities across the client and server. Custom JavaScript remains available wherever application-specific logic requires it.
 
