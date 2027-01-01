@@ -4,6 +4,10 @@
 
 **An AI-native JavaScript ecosystem for building, connecting, deploying, and operating applications.**
 
+**The application runtime for the AI era.**
+
+CoCreateJS gives humans and intelligent agents a shared runtime for defining functional applications rather than repeatedly implementing their underlying infrastructure. Declarative HTML, structured expressions, data, permissions, and workflows compose reusable capabilities across the client and server. Custom JavaScript remains available wherever application-specific logic requires it.
+
 From declarative interfaces to distributed infrastructure, CoCreateJS unifies application development, real-time communication, databases, security, AI-powered automation, and cloud orchestration in one extensible JavaScript ecosystem.
 
 Build applications with JavaScript. Connect AI through MCP. Give authorized agents the tools to understand, build, and operate your applications.
@@ -67,6 +71,7 @@ From understanding an objective to planning, executing, verifying, and completin
 ## Table of Contents
 
 - [Why CoCreateJS?](#why-cocreatejs)
+- [Why CoCreateJS Makes AI Better at Building Applications](#why-cocreatejs-makes-ai-better-at-building-applications)
 - [One Ecosystem, Three Pillars](#one-ecosystem-three-pillars)
 - [Quick Start](#quick-start)
 - [CoCreateClient — Build and Interact](#cocreateclient--build-and-interact)
@@ -135,6 +140,28 @@ Choose your frontend architecture, database provider, cloud infrastructure, and 
 CoCreateJS provides integrated capabilities without making every integration mandatory.
 
 **Build applications, not infrastructure.**
+
+---
+
+## Why CoCreateJS Makes AI Better at Building Applications
+
+AI-assisted development often requires a model to generate and maintain application-specific components, event handlers, state management, API clients, backend services, dependencies, and build configuration. As applications grow, understanding the relationships between those files can become a substantial part of the work.
+
+CoCreateJS offers a different approach: compose established runtime primitives into application definitions. Declarative HTML can express interface structure, presentation, data bindings, and interactions together, making a component easier for both humans and AI to inspect and modify in context. Applications can remain modular without requiring every interaction to become a separate JavaScript implementation.
+
+| Conventional code-generation workflow | CoCreateJS runtime composition |
+|---|---|
+| Generate application-specific implementations | Compose existing runtime capabilities |
+| Reconstruct behavior across source files | Keep related interface and behavior definitions together |
+| Implement recurring client and server operations | Reuse shared data, event, workflow, and communication primitives |
+| Maintain application-specific dependencies and build steps | Reuse the runtime and its distribution where appropriate |
+| Generate code to operate an application | Invoke configured, authorized runtime capabilities |
+
+This architecture is designed to reduce the amount of application-specific code and context an AI system must manage. Potential benefits include smaller generated outputs, faster iteration, reduced token consumption, and fewer repeated implementation errors. These are architectural goals, not quantified benchmark claims.
+
+The same principles support human developers, AI-assisted development, and agent-driven application creation. AI is not required for the resulting application to run. Declarative definitions execute through the runtime, while programmatic JavaScript remains available for unrestricted application extension within the permissions of the host environment.
+
+**AI defines the application. CoCreateJS runs it.**
 
 ---
 
@@ -291,6 +318,8 @@ CoCreateClient is a JavaScript runtime for building interactive, reactive, colla
 Its core philosophy is to make application behavior accessible through two complementary interfaces:
 
 **Declarative HTML and programmatic JavaScript.**
+
+For AI-assisted application creation, the declarative interface is especially useful: a single HTML component can describe its structure, styling, data bindings, and interactions without requiring separate application-specific JavaScript for every behavior. Larger applications can compose many such components while sharing the same runtime.
 
 ### A Dual API
 
@@ -1320,6 +1349,10 @@ Use the capabilities you need and extend the ecosystem as your requirements grow
 ### 12. Build Applications, Not Infrastructure
 
 Reduce the operational complexity required to create and run useful applications.
+
+### 13. Composition Before Reimplementation
+
+Give humans and intelligent agents reusable primitives for defining application behavior. Extend shared primitives when a general capability is missing, rather than duplicating existing functionality for each application or platform.
 
 ---
 
