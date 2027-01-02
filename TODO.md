@@ -34,4 +34,15 @@ Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENAN
 ## Client and application
 - [ ] H.1 Validate recent Canvas, Render, Elements, Events and Notification/badging changes in integrated environments; verify commits, browser tests and obsolete package deprecation.
 
+
+## CF06 deferred integration and regression work
+Config migration accepted; these are independent follow-ups, not blockers to Config acceptance.
+- [ ] Fetch/Chrome extensions: resolve application components, assets and API requests against the configured application host rather than the extension origin; verify resource routing and network behavior.
+- [ ] Workspace dependencies: reconcile stale nested Config, Elements and IndexedDB package copies and missing App-to-Apps workspace link; verify accepted source resolution and avoid duplicate Config instances within a runtime.
+- [ ] App: investigate and resolve the 15 baseline integration/setup test failures, including sibling-module setup and signup getAttributeAsync expectations.
+- [ ] Elements: resolve duplicate delete requests and the three existing browser events integration failures.
+- [ ] Plugins: resolve the baseline global library reference persistence assertion after a call returns a value.
+- [ ] Utils: investigate remaining baseline MIME mapping and file/server fixture failures.
+- [ ] Native application acceptance: validate Android, iOS and Windows distributions in their respective native runtimes; distinguish packaging success from runtime acceptance.
+
 Reported local progress is not proof of release readiness. Close tasks only with relevant source/version and test evidence; retain history in Git. Keep sensitive findings private.
