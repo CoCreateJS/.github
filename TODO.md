@@ -1,5 +1,5 @@
 # CoCreateJS Immediate To-do
-Revision 26 — 2027-01-02
+Revision 27 — 2027-01-02
 
 Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENANCE.md](MAINTENANCE.md) for standing responsibilities. Preserve roadmap IDs; priorities are provisional.
 
@@ -49,6 +49,12 @@ Actionable work only. See [ROADMAP.md](ROADMAP.md) for objectives and [MAINTENAN
 ## Security and protocol acceptance
 - [ ] D.1–D.7 Reconcile identity workflows, token lifecycle, authorization, KMS rotation/recovery and production WebAuthn.
 - [ ] F.1–F.7 Complete outstanding initial protocol acceptance described in ROADMAP.md; transition accepted implementations to monitoring.
+
+## Configuration migration and platform integration
+- [x] CF06 Config migration accepted at parent integration revision `02544bc9bfbece22596c42bbce3f5d22b542343b`. All eleven affected repositories were promoted and all eleven parent gitlinks synchronized: Utils `11620d9c8ced652cfd516c640f8e2a02f1a484a6`, Config `5d456fab274bea714985e506486d09ed0fc8233d`, Socket `eae4cf79fbb915b95cfacf960ef9f782f0372353`, Plugins `2e40d9763a25622c793cb2d92cb4a684143a020d`, Elements `648018c09e158fc6164ccb3377c12e7df98d8742`, IndexedDB `e104d2bc8e1145c64d46c105d8a9749737feaa6d`, Service Worker `7aa07af4535900ad54f341e884f52e0e28ecaf11`, Webpack `afa778067b1a4c0c77f26a68c1622008e463b645`, Apps `fc34744dfbfcd342f998022fb62c5aa122907de4`, Client `a10dab1a935578ac54523b1ac398a47a3fc4eb2c`, and App `d4239410caaa71283f49d5ada7cf941ffa601178`. CF06.5 validated these exact accepted source revisions. The unified Config contract was accepted; ordinary browser and Chrome extension Config initialization succeeded; fresh App and Client builds succeeded; no new material Config migration regressions were identified. This closes Config migration acceptance, not full application platform acceptance.
+- [ ] Independent platform follow-up: resolve Chrome extension application-resource and API routing; investigate stale nested dependencies and missing workspace links without conflating them with Config acceptance.
+- [ ] Independent regression follow-up: address existing App, Elements, Plugins and Utils test failures against their appropriate baselines.
+- [ ] Independent native validation follow-up: validate Android, iOS and Windows runtime behavior on supported native hosts.
 
 ## Client and application
 - [ ] DB client/server reconciliation: after server feature completion, inventory differences between browser DB and current server DB contracts and functionality; bring the client and replica lifecycle up to date where applicable. Include CRUD, query/index semantics, native binary and persistence behavior, synchronization, offline reads and B.4 stored `$evaluate` / `filter.evaluate` behavior. Determine which operations belong locally versus on the server, preserve authorization boundaries and avoid duplicate evaluation or loss of stored expressions during replica ingestion. Establish a dedicated implementation and validation strategy after inspection; do not require server-only capabilities in the browser.
